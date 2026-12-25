@@ -1,4 +1,22 @@
 {
   "version": 1,
-  "motivations": []
+  "motivations":
+  [
+    {
+      "id": 13,
+      "type": "QUOTE",
+      "title_ar": "النجاح",
+      "content_ar": "رحلة النجاح تبدأ بخطوة.",
+      "author_ar": "مجهول",
+      "title_fr": "Le succès",
+      "content_fr": "Le succès commence par un premier pas.",
+      "author_fr": "Anonyme",
+      "title_en": "Success",
+      "content_en": "Success begins with a first step.",
+      "author_en": "Anonymous",
+      "image": "images/motivation_13.jpg",
+      "categories": ["SUCCESS", "MOTIVATION"]
+    }
+    
+  ]
 }
