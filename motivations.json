@@ -1,7 +1,6 @@
 {
-  "version": 6,
-  "motivations":
-  [
+  "version": 7,
+  "motivations": [
     {
       "id": 1000000015,
       "type": "QUOTE",
@@ -14,9 +13,27 @@
       "title_en": "Success",
       "content_en": "Success begins with a first step.",
       "author_en": "Anonymous",
-      "image": "images/1000000013.jpg",
-      "categories": ["SUCCESS"]
+      "image": "images\/1000000013.jpg",
+      "categories": [
+        "SUCCESS"
+      ]
+    },
+    {
+      "id": 1000000016,
+      "type": "STORY",
+      "title_ar": "1",
+      "content_ar": "qqs",
+      "author_ar": "1",
+      "title_fr": "2",
+      "content_fr": "2",
+      "author_fr": "2",
+      "title_en": "2",
+      "content_en": "2",
+      "author_en": "2",
+      "image": "images\/motivation_1000000016.png",
+      "categories": [
+        "HAPPINESS"
+      ]
     }
-    
   ]
 }
