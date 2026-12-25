@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "motivations":
   [
     {
@@ -14,7 +14,7 @@
       "title_en": "Success",
       "content_en": "Success begins with a first step.",
       "author_en": "Anonymous",
-      "image": "images/motivation_13.jpg",
+      "image": "images/1000000013.jpg",
       "categories": ["SUCCESS", "MOTIVATION"]
     }
     
