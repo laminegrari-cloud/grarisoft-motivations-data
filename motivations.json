@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "motivations": [
     {
       "id": 1000000015,
@@ -33,6 +33,23 @@
       "image": "images\/motivation_1000000016.png",
       "categories": [
         "HAPPINESS"
+      ]
+    },
+    {
+      "id": 1000000017,
+      "type": "STORY",
+      "title_ar": "sq",
+      "content_ar": "bb",
+      "author_ar": "bb",
+      "title_fr": "bb",
+      "content_fr": "bbb",
+      "author_fr": "bbb",
+      "title_en": "bb",
+      "content_en": "bb",
+      "author_en": "bbb",
+      "image": "images\/motivation_1000000017.jpg",
+      "categories": [
+        "MOTIVATION"
       ]
     }
   ]
