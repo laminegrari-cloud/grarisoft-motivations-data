@@ -37,19 +37,19 @@
     },
     {
       "id": 1000000017,
-      "type": "STORY",
-      "title_ar": "sq",
-      "content_ar": "bb",
-      "author_ar": "bb",
-      "title_fr": "bb",
-      "content_fr": "bbb",
-      "author_fr": "bbb",
-      "title_en": "bb",
-      "content_en": "bb",
-      "author_en": "bbb",
+      "type": "QUOTE",
+      "title_ar": "ssqs",
+      "content_ar": "sqs",
+      "author_ar": "dqsd",
+      "title_fr": "dsqd",
+      "content_fr": "dqd",
+      "author_fr": "dqsd",
+      "title_en": "ds",
+      "content_en": "ddqd",
+      "author_en": "fsd",
       "image": "images\/motivation_1000000017.jpg",
       "categories": [
-        "MOTIVATION"
+        "SUCCESS"
       ]
     }
   ]
