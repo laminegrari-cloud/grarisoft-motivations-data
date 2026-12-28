@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "motivations": [
     {
       "id": 1000000015,
@@ -67,6 +67,38 @@
       "image": "images\/motivation_1000000018.jpg",
       "categories": [
         "MOTIVATION"
+      ]
+    },
+    {
+      "id": 1000000019,
+      "type": "QUOTE",
+      "title_ar": "1111",
+      "content_ar": "1111",
+      "author_ar": "1111",
+      "title_fr": "1111",
+      "content_fr": "1111",
+      "author_fr": "1111",
+      "title_en": "1111",
+      "content_en": "1111",
+      "author_en": "1111",
+      "image": "images\/motivation_1000000019.jpg",
+      "categories": []
+    },
+    {
+      "id": 1000000020,
+      "type": "QUOTE",
+      "title_ar": "1111",
+      "content_ar": "1111",
+      "author_ar": "1111",
+      "title_fr": "1111",
+      "content_fr": "1111",
+      "author_fr": "1111",
+      "title_en": "1111",
+      "content_en": "1111",
+      "author_en": "1111",
+      "image": "images\/motivation_1000000020.jpg",
+      "categories": [
+        "LIFE"
       ]
     }
   ]
