@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "motivations": [
     {
       "id": 1000000015,
@@ -50,6 +50,23 @@
       "image": "images\/motivation_1000000017.jpg",
       "categories": [
         "SUCCESS"
+      ]
+    },
+    {
+      "id": 1000000018,
+      "type": "STORY",
+      "title_ar": "sdfd",
+      "content_ar": "fsdfsd",
+      "author_ar": "fsdf",
+      "title_fr": "",
+      "content_fr": "",
+      "author_fr": "",
+      "title_en": "",
+      "content_en": "",
+      "author_en": "",
+      "image": "images\/motivation_1000000018.jpg",
+      "categories": [
+        "MOTIVATION"
       ]
     }
   ]
