@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "motivations": [
     {
       "id": 1000000015,
@@ -53,6 +53,23 @@
       "categories": [
         "LIFE",
         "PERSONAL_GROWTH"
+      ]
+    },
+    {
+      "id": 1000000023,
+      "type": "QUOTE",
+      "title_ar": "",
+      "content_ar": "Même si la vie devient ennuyeuse, ne te marie jamais.",
+      "author_ar": "",
+      "title_fr": "",
+      "content_fr": "Même si la vie devient ennuyeuse, ne te marie jamais.",
+      "author_fr": "",
+      "title_en": "",
+      "content_en": "Même si la vie devient ennuyeuse, ne te marie jamais.",
+      "author_en": "",
+      "image": "images\/motivation_1000000023.jpg",
+      "categories": [
+        "LIFE"
       ]
     }
   ]
