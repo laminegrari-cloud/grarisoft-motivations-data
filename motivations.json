@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "motivations": [
     {
       "id": 1000000015,
@@ -70,6 +70,23 @@
       "image": "images\/motivation_1000000023.jpg",
       "categories": [
         "LIFE"
+      ]
+    },
+    {
+      "id": 1000000024,
+      "type": "QUOTE",
+      "title_ar": "",
+      "content_ar": "Gardez celui qui reste avec vous .",
+      "author_ar": "",
+      "title_fr": "",
+      "content_fr": "Gardez celui qui reste avec vous .",
+      "author_fr": "",
+      "title_en": "",
+      "content_en": "Gardez celui qui reste avec vous .",
+      "author_en": "",
+      "image": "images\/motivation_1000000024.jpg",
+      "categories": [
+        "FRIENDSHIP"
       ]
     }
   ]
